@@ -976,6 +976,36 @@ footer h4 {
 	color: #fff;
 }
 
+/* Contact line that stands where a form was */
+
+.contact-line {
+	margin-top: 45px;
+}
+
+#nava-radio p.contact-line {
+	color: #fff;
+}
+
+.contact-line .bttn {
+	display: inline-block;
+	height: auto;
+	min-height: 44px;
+	line-height: 40px;
+	margin: 6px 0 6px 6px;
+	top: 0;
+	font-size: 14px;
+	text-transform: none;
+	vertical-align: middle;
+}
+
+.contact-info a {
+	color: #fff;
+	text-decoration: underline;
+	display: inline-block;
+	padding: 8px 0;
+	margin: -8px 0;
+}
+
 /* 8. PODCAST STYLES */
 
 .album-podcasts {
